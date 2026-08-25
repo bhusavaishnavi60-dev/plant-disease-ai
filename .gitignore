@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+PlantDoc-Dataset/
+
+# Model files
+models/
+*.h5
+*.keras
+*.pth
+
+# Reports
+reports/
+
+# VS Code
+.vscode/
